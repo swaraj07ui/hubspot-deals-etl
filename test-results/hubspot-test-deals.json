@@ -1,0 +1,70 @@
+{
+  "portal_id": "248363829",
+  "portal_name": "DLT Demo Lab",
+  "region": "na2",
+  "app_name": "DLT Deals Extractor",
+  "credential_type": "HubSpot Service Key (replaces Legacy Private Apps on new accounts)",
+  "service_key_id": "66763680",
+  "required_scopes": [
+    "crm.objects.deals.read",
+    "crm.schemas.deals.read"
+  ],
+  "token_storage": "Stored locally in git-ignored .env (HUBSPOT_ACCESS_TOKEN); never committed.",
+  "test_deals": [
+    {
+      "deal_id": "381053663932",
+      "dealname": "Starter Analytics Deal",
+      "amount": 5000,
+      "dealstage": "qualifiedtobuy",
+      "dealstage_label": "Qualified To Buy",
+      "pipeline": "default",
+      "dealtype": "newbusiness",
+      "closedate": "2027-03-15",
+      "description": "Entry-level analytics package for SMB customer"
+    },
+    {
+      "deal_id": "381053663964",
+      "dealname": "Mid-Market Expansion Deal",
+      "amount": 25000,
+      "dealstage": "presentationscheduled",
+      "dealstage_label": "Presentation Scheduled",
+      "pipeline": "default",
+      "dealtype": "existingbusiness",
+      "closedate": "2027-04-30",
+      "description": "Mid-market CRM analytics expansion deal"
+    },
+    {
+      "deal_id": "381050936051",
+      "dealname": "Annual Growth License",
+      "amount": 50000,
+      "dealstage": "closedwon",
+      "dealstage_label": "Closed Won",
+      "pipeline": "default",
+      "dealtype": "newbusiness",
+      "closedate": "2027-02-28",
+      "description": "Signed annual enterprise analytics license"
+    },
+    {
+      "deal_id": "381061016306",
+      "dealname": "Enterprise Suite Deal",
+      "amount": 75000,
+      "dealstage": "closedlost",
+      "dealstage_label": "Closed Lost",
+      "pipeline": "default",
+      "dealtype": "newbusiness",
+      "closedate": "2027-01-31",
+      "description": "Enterprise evaluation deferred due to Q1 budget freeze"
+    },
+    {
+      "deal_id": "381050937040",
+      "dealname": "Global Multi-Year Contract",
+      "amount": 100000,
+      "dealstage": "closedwon",
+      "dealstage_label": "Closed Won",
+      "pipeline": "default",
+      "dealtype": "existingbusiness",
+      "closedate": "2027-05-15",
+      "description": "Global multi-year HubSpot DLT integration rollout"
+    }
+  ]
+}

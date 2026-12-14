@@ -1,0 +1,283 @@
+{
+  "base_url": "http://localhost:5200",
+  "portal_id": "248363829",
+  "scan_id": "live-hubspot-deals-1797233128",
+  "health_status_code": 200,
+  "health_response": {
+    "pipeline": {
+      "database_health": true,
+      "destination_type": "sqlite",
+      "pipeline_name": "hubspot_deals_extraction",
+      "source_type": "hubspot_deals",
+      "supports_checkpoints": true,
+      "uses_api_service": true
+    },
+    "service": "hubspot_deals_extraction",
+    "status": "healthy",
+    "timestamp": "2026-12-14T07:25:31.294333+00:00",
+    "version": "1.0.0"
+  },
+  "start_status_code": 202,
+  "start_response": {
+    "success": true,
+    "scanId": "live-hubspot-deals-1797233128",
+    "status": "pending",
+    "message": "Scan initialization accepted and is now processing in the background."
+  },
+  "status_history": [
+    "running",
+    "running",
+    "completed"
+  ],
+  "final_status": {
+    "scanId": "live-hubspot-deals-1797233128",
+    "organizationId": "248363829",
+    "type": "deal",
+    "status": "completed",
+    "startTime": "2026-12-14T07:25:35",
+    "endTime": "2026-12-14T07:25:39",
+    "lastHeartbeat": "2026-12-14T07:25:39",
+    "recordsExtracted": 5,
+    "errorMessage": null,
+    "config": {
+      "auth": {
+        "configured": true
+      },
+      "filters": {
+        "properties": [
+          "dealname",
+          "amount",
+          "dealstage",
+          "pipeline",
+          "closedate",
+          "createdate",
+          "hs_lastmodifieddate",
+          "dealtype",
+          "description",
+          "hs_object_id"
+        ],
+        "archived": false,
+        "includeArchived": false,
+        "includeProperties": true,
+        "batchSize": 2,
+        "checkpointInterval": 1
+      },
+      "type": [
+        "deal"
+      ]
+    },
+    "metadata": {
+      "pipeline_name": "hubspot_deals_extraction",
+      "destination": "sqlite",
+      "dataset_name": "hubspot_deals_248363829",
+      "source_type": "hubspot_deals",
+      "table_record_counts": {
+        "deal_properties": 208,
+        "deals": 5
+      },
+      "extraction_summary": {
+        "total_records": 5
+      },
+      "completed_at": "2026-12-14T07:25:39.938854+00:00"
+    },
+    "duration": 4.0,
+    "checkpointInfo": {
+      "latestCheckpoint": {
+        "id": 3,
+        "job_id": "live-hubspot-deals-1797233128",
+        "createdAt": "2026-12-14T07:25:39",
+        "phase": "deals_completed",
+        "recordsProcessed": 5,
+        "totalEstimated": null,
+        "cursor": null,
+        "pageNumber": 3,
+        "batchSize": 2,
+        "lastProcessedId": null,
+        "lastProcessedTimestamp": null,
+        "checkpoint_data": {
+          "service": "hubspot_deals",
+          "tenant_id": "248363829",
+          "completion_status": "success",
+          "total_pages": 3,
+          "final_total": 5
+        },
+        "progress_percentage": null
+      },
+      "progress": null,
+      "lastCheckpointAt": "2026-12-14T07:25:39"
+    }
+  },
+  "tables_response": {
+    "success": true,
+    "data": {
+      "scanId": "live-hubspot-deals-1797233128",
+      "datasetName": "hubspot_deals_248363829",
+      "tables": [
+        {
+          "name": "deal_properties",
+          "rowCount": 208,
+          "extractedCount": 208
+        },
+        {
+          "name": "deals",
+          "rowCount": 5,
+          "extractedCount": 5
+        }
+      ],
+      "totalTables": 2
+    }
+  },
+  "extracted_deals_count": 5,
+  "extracted_deals_summary": [
+    {
+      "id": "381053663932",
+      "dealname": "Starter Analytics Deal",
+      "amount": 5000.0,
+      "dealstage": "qualifiedtobuy",
+      "dealtype": "newbusiness",
+      "closedate": "2027-03-15T07:04:42.180000+00:00",
+      "description": "Entry-level analytics package for SMB customer",
+      "_extracted_at": "2026-12-14T07:25:39.211610+00:00",
+      "_scan_id": "live-hubspot-deals-1797233128",
+      "_tenant_id": "248363829"
+    },
+    {
+      "id": "381053663964",
+      "dealname": "Mid-Market Expansion Deal",
+      "amount": 25000.0,
+      "dealstage": "presentationscheduled",
+      "dealtype": "existingbusiness",
+      "closedate": "2027-04-30T07:09:08.675000+00:00",
+      "description": "Mid-market CRM analytics expansion deal",
+      "_extracted_at": "2026-12-14T07:25:39.223874+00:00",
+      "_scan_id": "live-hubspot-deals-1797233128",
+      "_tenant_id": "248363829"
+    },
+    {
+      "id": "381050936051",
+      "dealname": "Annual Growth License",
+      "amount": 50000.0,
+      "dealstage": "closedwon",
+      "dealtype": "newbusiness",
+      "closedate": "2027-02-28T07:16:10.336000+00:00",
+      "description": "Signed annual enterprise analytics license",
+      "_extracted_at": "2026-12-14T07:25:38.395972+00:00",
+      "_scan_id": "live-hubspot-deals-1797233128",
+      "_tenant_id": "248363829"
+    },
+    {
+      "id": "381061016306",
+      "dealname": "Enterprise Suite Deal",
+      "amount": 75000.0,
+      "dealstage": "closedlost",
+      "dealtype": "newbusiness",
+      "closedate": "2027-01-31T07:19:38.034000+00:00",
+      "description": "Enterprise evaluation deferred due to Q1 budget freeze",
+      "_extracted_at": "2026-12-14T07:25:39.820721+00:00",
+      "_scan_id": "live-hubspot-deals-1797233128",
+      "_tenant_id": "248363829"
+    },
+    {
+      "id": "381050937040",
+      "dealname": "Global Multi-Year Contract",
+      "amount": 100000.0,
+      "dealstage": "closedwon",
+      "dealtype": "existingbusiness",
+      "closedate": "2027-05-15T07:21:36.172000+00:00",
+      "description": "Global multi-year HubSpot DLT integration rollout",
+      "_extracted_at": "2026-12-14T07:25:38.436409+00:00",
+      "_scan_id": "live-hubspot-deals-1797233128",
+      "_tenant_id": "248363829"
+    }
+  ],
+  "database_verification": {
+    "db_file": "local_dev.db",
+    "table_name": "hubspot_deals_248363829__deals",
+    "row_count": 5,
+    "rows": [
+      {
+        "id": "381053663932",
+        "dealname": "Starter Analytics Deal",
+        "amount": 5000.0,
+        "dealstage": "qualifiedtobuy",
+        "_scan_id": "live-hubspot-deals-1797233128",
+        "_tenant_id": "248363829"
+      },
+      {
+        "id": "381053663964",
+        "dealname": "Mid-Market Expansion Deal",
+        "amount": 25000.0,
+        "dealstage": "presentationscheduled",
+        "_scan_id": "live-hubspot-deals-1797233128",
+        "_tenant_id": "248363829"
+      },
+      {
+        "id": "381050936051",
+        "dealname": "Annual Growth License",
+        "amount": 50000.0,
+        "dealstage": "closedwon",
+        "_scan_id": "live-hubspot-deals-1797233128",
+        "_tenant_id": "248363829"
+      },
+      {
+        "id": "381061016306",
+        "dealname": "Enterprise Suite Deal",
+        "amount": 75000.0,
+        "dealstage": "closedlost",
+        "_scan_id": "live-hubspot-deals-1797233128",
+        "_tenant_id": "248363829"
+      },
+      {
+        "id": "381050937040",
+        "dealname": "Global Multi-Year Contract",
+        "amount": 100000.0,
+        "dealstage": "closedwon",
+        "_scan_id": "live-hubspot-deals-1797233128",
+        "_tenant_id": "248363829"
+      }
+    ],
+    "checkpoints": [
+      {
+        "phase": "deals",
+        "recordsProcessed": 2,
+        "cursor": "381050937041",
+        "pageNumber": 1
+      },
+      {
+        "phase": "deals",
+        "recordsProcessed": 4,
+        "cursor": "381053663965",
+        "pageNumber": 2
+      },
+      {
+        "phase": "deals_completed",
+        "recordsProcessed": 5,
+        "cursor": null,
+        "pageNumber": 3
+      }
+    ]
+  },
+  "scan_statistics": {
+    "success": true,
+    "data": {
+      "total_jobs": 1,
+      "completed_jobs": 1,
+      "status_breakdown": {
+        "pending": 0,
+        "running": 0,
+        "completed": 1,
+        "paused": 0,
+        "failed": 0,
+        "cancelled": 0,
+        "crashed": 0,
+        "resuming": 0
+      },
+      "recent_jobs_7_days": 1,
+      "total_records_extracted": 5,
+      "average_extraction_time_seconds": 4.0,
+      "organization_filter": null,
+      "generated_at": "2026-12-14T07:25:48.692244+00:00"
+    }
+  },
+  "swagger_docs_status": 200
+}

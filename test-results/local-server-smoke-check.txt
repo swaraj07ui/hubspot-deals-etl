@@ -1,0 +1,12 @@
+=== Local Server Smoke Check (Port 5200, SQLite local_dev.db) ===
+Timestamp: 2026-12-13T18:44:02Z
+
+1. GET http://localhost:5200/health -> HTTP 200 OK
+{"pipeline":{"database_health":true,"destination_type":"sqlite","pipeline_name":"hubspot_deals_extraction","source_type":"hubspot_deals","supports_checkpoints":true,"uses_api_service":true},"service":"hubspot_deals_extraction","status":"healthy","timestamp":"2026-12-13T18:44:02.189532+00:00","version":"1.0.0"}
+
+2. GET http://localhost:5200/docs/ -> HTTP 200 OK (Swagger UI rendered)
+
+3. GET http://localhost:5200/api/swagger.json -> HTTP 200 OK (OpenAPI 2.0 specification served)
+
+4. GET http://localhost:5200/api/pipeline/info -> HTTP 200 OK
+{"success": true, "data": {"pipeline_name": "hubspot_deals_extraction", "destination_type": "sqlite", "source_type": "hubspot_deals", "uses_api_service": true, "database_health": true, "supports_checkpoints": true}}
